@@ -1,0 +1,1 @@
+room_goto(Room4); // Make sure Room4 is the exact name of your room in the asset browser

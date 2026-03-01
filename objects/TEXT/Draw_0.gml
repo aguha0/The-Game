@@ -1,0 +1,1 @@
+draw_text (x, y, "Tap E to grab sword, tap space to attack");
